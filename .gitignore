@@ -1,14 +1,55 @@
-# .NET
-**/bin/
-**/obj/
+```
+# Dependencies
+node_modules/
+packages/
 
-# Node
-**/node_modules/
-**/dist/
+# Build outputs
+dist/
+build/
+target/
+bin/
+obj/
 
-# IDE
+# IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Coverage reports
+coverage/
+htmlcov/
+
+# Testing
+.nyc_output/
+coverage.lcov
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+```
